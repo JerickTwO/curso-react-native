@@ -1,7 +1,7 @@
 import { StatusBar } from "expo-status-bar";
 import {  StyleSheet, View } from "react-native";
 import Main from "./components/Main";
-import styles from "./global.css";
+import "./global.css"
 import { SafeAreaProvider } from "react-native-safe-area-context";
 
 export default function App() {

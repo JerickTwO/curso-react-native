@@ -27,7 +27,10 @@
   },
   "private": true,
   "devDependencies": {
+    "@react-native-community/cli": "^20.0.2",
+    "@react-native/metro-config": "0.81.4",
     "@types/react": "~19.1.10",
+    "babel-preset-expo": "^54.0.2",
     "eslint": "^9.0.0",
     "eslint-config-expo": "~10.0.0",
     "eslint-config-prettier": "^10.1.8",
